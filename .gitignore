@@ -1,0 +1,36 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+venv/
+ENV/
+env/
+.venv/
+
+# Next.js build and cache outputs
+.next/
+out/
+build/
+dist/
+
+# Local databases and caches
+*.db
+*.sqlite3
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.eslintcache
+
+# Sensitive credentials & local configs
+.env
+.env.*.local
+agent/agent_config.json
+agent_config.json
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
